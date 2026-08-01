@@ -10,7 +10,7 @@ const { chromium } = require("playwright");
 
     let total = 0;
 
-    for(let seed=79;seed<=88;seed++){
+    for(let seed=6;seed<=15;seed++){
 
         const url=`https://sanand0.github.io/tdsdata/js_table/?seed=${seed}`;
 
